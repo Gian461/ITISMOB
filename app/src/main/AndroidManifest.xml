@@ -26,6 +26,24 @@
             android:name=".RegisterActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".VerificationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".OrganizationDirectoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".OrganizationDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".UserProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>

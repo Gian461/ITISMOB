@@ -26,4 +26,102 @@
     <string name="err_age">Enter a valid age (16–99)</string>
     <string name="err_password">Password must be at least 8 characters</string>
     <string name="err_password_match">Passwords do not match</string>
+
+    <!-- Verification -->
+    <string name="verify_title">Verify your account</string>
+    <string name="verify_subtitle">Link your DLSU details so organizations can confirm you\'re a Lasallian.</string>
+    <string name="degree_program">Degree program</string>
+    <string name="degree_hint">Select your degree program</string>
+    <string name="interests">Interests (optional)</string>
+    <string name="interests_hint">Used to recommend organizations for you</string>
+    <string name="facebook_account">Facebook account (optional)</string>
+    <string name="facebook_hint">Profile name or link</string>
+    <string name="facebook_helper">Lets you see which friends are in organizations</string>
+    <string name="facebook_not_linked">Not linked</string>
+    <string name="facebook_linked">Linked: %1$s</string>
+    <string name="link_facebook">Link account</string>
+    <string name="unlink_facebook">Unlink</string>
+    <string name="verify_account">Verify account</string>
+    <string name="account_verified">Account verified</string>
+
+    <!-- Directory -->
+    <string name="directory_title">Organizations</string>
+    <string name="directory_subtitle">Find where you belong at DLSU</string>
+    <string name="search_hint">Search by organization name</string>
+    <string name="logout">Log out</string>
+    <string name="filter">Filter</string>
+    <string name="filter_with_count">Filter (%1$d)</string>
+    <string name="recommended_for_you">Recommended for you</string>
+    <string name="all_organizations">All organizations</string>
+    <string name="members_count">%1$d members</string>
+    <string name="no_results">No organizations match your search or filters.</string>
+    <string name="org_details_soon">%1$s: details screen coming soon</string>
+    <plurals name="results_count">
+        <item quantity="one">%1$d result</item>
+        <item quantity="other">%1$d results</item>
+    </plurals>
+
+    <!-- Filter menu -->
+    <string name="filter_title">Filter organizations</string>
+    <string name="filter_hint">Show organizations that have any of the selected tags</string>
+    <string name="filter_chip_label">%1$s (%2$d)</string>
+    <string name="clear_all">Clear all</string>
+    <string name="apply_filters">Show results</string>
+
+    <string-array name="degree_programs">
+        <item>AB Communication Arts</item>
+        <item>BS Accountancy</item>
+        <item>BS Biology</item>
+        <item>BS Computer Engineering</item>
+        <item>BS Computer Science</item>
+        <item>BS Electronics and Communications Engineering</item>
+        <item>BS Information Systems</item>
+        <item>BS Marketing Management</item>
+        <item>BS Psychology</item>
+        <item>BS Software Technology</item>
+    </string-array>
+
+    <!-- Errors (verification) -->
+    <string name="err_degree">Select your degree program</string>
+    <string name="err_facebook">Enter your Facebook profile name or link first</string>
+
+    <!-- Organization details -->
+    <string name="back">Back</string>
+    <string name="about">About</string>
+    <string name="requirements">Membership requirements</string>
+    <string name="contact_info">Contact info</string>
+    <string name="officers">Officers</string>
+    <string name="apply_join">Apply / Join</string>
+    <string name="apply_soon">%1$s: applying coming soon</string>
+    <!-- Sample text until the backend is connected -->
+    <string name="sample_requirements">• Currently enrolled DLSU student\n• Short application form\n• Attend the orientation</string>
+    <string name="sample_contact">Email: org@dlsu.edu.ph\nFacebook: facebook.com/dlsuorg</string>
+    <string name="sample_officers">President: Juan Dela Cruz\nVice President: Maria Santos\nSecretary: Paolo Reyes</string>
+
+    <!-- User profile -->
+    <string name="profile_title">My profile</string>
+    <string name="photo">Photo</string>
+    <string name="change_photo">Change photo</string>
+    <string name="photo_soon">Photo upload coming soon</string>
+    <string name="college">College</string>
+    <string name="college_hint">Select your college</string>
+    <string name="personal_bio">Personal bio</string>
+    <string name="save_changes">Save changes</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="my_applications">My applications</string>
+    <string name="friends_in_orgs">Friends in organizations</string>
+    <string name="err_college">Select your college</string>
+    <!-- Sample text until the backend is connected -->
+    <string name="sample_applications">Data &amp; Analytics Circle: Accepted\nAnime &amp; Manga Society: Pending\nAnimo Ultimate Frisbee Club: Rejected</string>
+    <string name="sample_friends">Maria Lopez: Animo Coders Guild\nJon Rivera: Game Development Studio\nAngela Tolentino: Anime &amp; Manga Society</string>
+    <string-array name="colleges">
+        <item>Br. Andrew Gonzalez FSC College of Education</item>
+        <item>College of Computer Studies</item>
+        <item>College of Law</item>
+        <item>College of Liberal Arts</item>
+        <item>College of Science</item>
+        <item>Gokongwei College of Engineering</item>
+        <item>Ramon V. del Rosario College of Business</item>
+        <item>School of Economics</item>
+    </string-array>
 </resources>
