@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dlsu_green">#006A3B</color>
+    <color name="dlsu_green_dark">#004D2B</color>
+    <color name="dlsu_green_light">#E6F2EB</color>
+    <color name="field_gray">#D9D9D9</color>
+    <color name="text_primary">#1B1B1B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#5F5F5F</color>
+</resources>
