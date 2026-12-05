@@ -93,7 +93,6 @@
     <string name="officers">Officers</string>
     <string name="apply_join">Apply / Join</string>
     <string name="apply_soon">%1$s: applying coming soon</string>
-    <!-- Sample text until the backend is connected -->
     <string name="sample_requirements">• Currently enrolled DLSU student\n• Short application form\n• Attend the orientation</string>
     <string name="sample_contact">Email: org@dlsu.edu.ph\nFacebook: facebook.com/dlsuorg</string>
     <string name="sample_officers">President: Juan Dela Cruz\nVice President: Maria Santos\nSecretary: Paolo Reyes</string>
@@ -111,9 +110,9 @@
     <string name="my_applications">My applications</string>
     <string name="friends_in_orgs">Friends in organizations</string>
     <string name="err_college">Select your college</string>
-    <!-- Sample text until the backend is connected -->
     <string name="sample_applications">Data &amp; Analytics Circle: Accepted\nAnime &amp; Manga Society: Pending\nAnimo Ultimate Frisbee Club: Rejected</string>
     <string name="sample_friends">Maria Lopez: Animo Coders Guild\nJon Rivera: Game Development Studio\nAngela Tolentino: Anime &amp; Manga Society</string>
+
     <string-array name="colleges">
         <item>Br. Andrew Gonzalez FSC College of Education</item>
         <item>College of Computer Studies</item>

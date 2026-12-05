@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_manage"
+        android:icon="@drawable/ic_search"
+        android:title="Manage Org" />
+    <item
+        android:id="@+id/nav_announcements"
+        android:icon="@drawable/ic_search"
+        android:title="Post Updates" />
+    <item
+        android:id="@+id/nav_applicants"
+        android:icon="@drawable/ic_search"
+        android:title="Applicants" />
+</menu>

@@ -1,18 +1,16 @@
 package com.itismob.s02.lucas.gian.carlo.mco;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.widget.TextView;
 import android.widget.Toast;
-
 import androidx.appcompat.app.AppCompatActivity;
-
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.textfield.MaterialAutoCompleteTextView;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 
-/** User profile screen. */
 public class UserProfileActivity extends AppCompatActivity {
 
     private TextInputLayout tilDegree, tilCollege;
@@ -35,19 +33,23 @@ public class UserProfileActivity extends AppCompatActivity {
         MaterialButton btnChangePhoto = findViewById(R.id.btnChangePhoto);
         MaterialButton btnSave = findViewById(R.id.btnSaveProfile);
 
-        tvBack.setOnClickListener(v -> finish()); // back to the directory
+        tvBack.setOnClickListener(v -> finish());
 
-        // Degree program and college dropdowns
         this.actDegree.setSimpleItems(R.array.degree_programs);
         this.actDegree.setText(UserSession.degreeProgram, false);
         this.actCollege.setSimpleItems(R.array.colleges);
 
         btnChangePhoto.setOnClickListener(v ->
-                // TODO: let the user pick a photo from the gallery.
                 Toast.makeText(this, R.string.photo_soon, Toast.LENGTH_SHORT).show());
         btnSave.setOnClickListener(v -> attemptSave());
 
-        // TODO: show the real applications and Facebook friends. Prototype: sample text from strings.xml.
+        findViewById(R.id.btnLogout).setOnClickListener(v -> {
+            UserSession.reset();
+            Intent login = new Intent(this, MainActivity.class);
+            login.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+            startActivity(login);
+            finish();
+        });
     }
 
     private void attemptSave() {
@@ -70,8 +72,6 @@ public class UserProfileActivity extends AppCompatActivity {
 
         if (!valid) return;
 
-        // TODO: save the profile to your backend (e.g. Firestore).
-        // Prototype only: keep the degree program in memory.
         UserSession.degreeProgram = degree;
         Toast.makeText(this, R.string.profile_saved, Toast.LENGTH_SHORT).show();
     }

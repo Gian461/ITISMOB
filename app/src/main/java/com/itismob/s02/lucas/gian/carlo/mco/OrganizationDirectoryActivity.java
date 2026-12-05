@@ -73,7 +73,17 @@ public class OrganizationDirectoryActivity extends AppCompatActivity
             @Override public void afterTextChanged(Editable s) { refresh(); }
         });
 
-        findViewById(R.id.btnLogout).setOnClickListener(v -> logout());
+        findViewById(R.id.btnProfile).setOnClickListener(v ->
+                startActivity(new Intent(this, UserProfileActivity.class))
+        );
+
+        findViewById(R.id.btnNotifications).setOnClickListener(v ->
+                startActivity(new Intent(this, NotificationsActivity.class))
+        );
+
+        findViewById(R.id.btnOfficerDash).setOnClickListener(v ->
+                startActivity(new Intent(this, OfficerDashboardActivity.class))
+        );
 
         btnFilter.setOnClickListener(v ->
                 FilterBottomSheet.newInstance(selectedTags)
@@ -116,15 +126,6 @@ public class OrganizationDirectoryActivity extends AppCompatActivity
         btnFilter.setText(selectedTags.isEmpty()
                 ? getString(R.string.filter)
                 : getString(R.string.filter_with_count, selectedTags.size()));
-    }
-
-    private void logout() {
-        // Prototype: just reset the in-memory session and return to the login screen.
-        UserSession.reset();
-        Intent login = new Intent(this, MainActivity.class);
-        login.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-        startActivity(login);
-        finish();
     }
 
     private void openOrganization(Organization org) {

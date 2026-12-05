@@ -181,5 +181,16 @@
             android:text="@string/sample_friends"
             android:textColor="@color/text_secondary"
             android:textSize="14sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="32dp"
+            android:text="@string/logout"
+            android:textColor="#D32F2F"
+            app:cornerRadius="20dp"
+            app:strokeColor="#D32F2F" />
     </LinearLayout>
 </ScrollView>

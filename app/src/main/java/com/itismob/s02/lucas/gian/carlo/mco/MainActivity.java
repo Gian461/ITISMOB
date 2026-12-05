@@ -72,9 +72,11 @@ public class MainActivity extends AppCompatActivity {
 
         if (!valid) return;
 
-        // TODO: authenticate against your backend (e.g. Firebase Auth),
-        // then open the organization list screen.
-        Toast.makeText(this, "Login successful (placeholder)", Toast.LENGTH_SHORT).show();
+        // TODO: authenticate against your backend (e.g. Firebase Auth).
+        // Prototype: any valid-looking DLSU email + password goes straight to the directory.
+        Intent next = new Intent(this, OrganizationDirectoryActivity.class);
+        next.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        startActivity(next);
     }
 
     private String getText(TextInputEditText et) {

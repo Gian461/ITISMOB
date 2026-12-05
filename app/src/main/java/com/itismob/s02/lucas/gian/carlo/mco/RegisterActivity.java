@@ -1,5 +1,6 @@
 package com.itismob.s02.lucas.gian.carlo.mco;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.widget.Button;
@@ -95,6 +96,12 @@ public class RegisterActivity extends AppCompatActivity {
 
         // TODO: save the account to your backend (e.g. Firebase Auth + Firestore).
         Toast.makeText(this, "Account created (placeholder)", Toast.LENGTH_SHORT).show();
+
+        // Next step: account verification (screen 3).
+        Intent next = new Intent(this, VerificationActivity.class);
+        next.putExtra(VerificationActivity.EXTRA_EMAIL, email);
+        next.putExtra(VerificationActivity.EXTRA_ID_NUMBER, idNumber);
+        startActivity(next);
         finish();
     }
 
